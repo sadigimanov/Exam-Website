@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>İmtahan bitdi</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">İmtahan</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <ul class="menu">
+        <li><a href="index.html">Baş səhifə</a></li>
+        <li><a href="#">Balansını artır</a></li>
+        <li><a href="exam-info.html">İmtahan ver</a></li>
+        <li><a href="upload.html">Yeni Pdf Yukle</a></li>
+        <li><a href="#">İmtahan nəticələri</a></li>
+        <li><a href="#">Ödənişlər</a></li>
+        <li><a href="#">Xəbərlər</a></li>
+        <li><a href="#">Profil</a></li>
+        <li><a href="#">Əlaqə</a></li>
+        <li><a href="#">Çıxış</a></li>
+    </ul>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+    <div class="exam-finished-box">
+
+        <h3><span style="color: green; font-size: 22px;">✔</span> İmtahan bitdi</h3>
+
+        <p>
+            Siz <strong id="score" style="color: green;"></strong> bal topladınız. <br>
+            <span id="total"></span> sualdan,
+            <span id="correct" style="color: green"></span> düz,
+            <span id="wrong" style="color: red"></span> səhv cavab verdiniz.
+        </p>
+
+        <p>
+            Səhv cavab verdiyiniz suallar və digər məlumatlar üçün
+            <a style="color: blue;" href="result.html" id="viewDetailsLink">bura</a> daxil olun.
+        </p>
+
+    </div>
+
+</div>
+
+<script src="/js/exam-finished.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İmtahan haqqında məlumat</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="header">İmtahan</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+  <ul class="menu">
+    <li><a href="index.html">Baş səhifə</a></li>
+    <li><a href="#">Balansını artır</a></li>
+    <li><a href="exam-info.html">İmtahan ver</a></li>
+    <li><a href="upload.html">Yeni Pdf Yukle</a></li>
+    <li><a href="#">İmtahan nəticələri</a></li>
+    <li><a href="#">Ödənişlər</a></li>
+    <li><a href="#">Xəbərlər</a></li>
+    <li><a href="#">Profil</a></li>
+    <li><a href="#">Əlaqə</a></li>
+    <li><a href="#">Çıxış</a></li>
+  </ul>
+</div>
+
+<div class="content">
+
+  <div class="section-title">İmtahan haqqında məlumat</div>
+
+  <table class="exam-table">
+    <tr>
+      <td><strong>İmtahan adı</strong></td>
+      <td id="examTitle">Yüklənir...</td>
+    </tr>
+    <tr>
+      <td><strong>Sual sayı</strong></td>
+      <td id="questionCount">Yüklənir...</td>
+    </tr>
+    <tr>
+      <td><strong>Dəyəri</strong></td>
+      <td>0.00 AZN</td>
+    </tr>
+    <tr>
+      <td><strong>Düzgün cavaba baxmaq imkanı</strong></td>
+      <td><input type="checkbox" id="showCorrectToggle"></td>
+    </tr>
+  </table>
+
+  <div style="margin-top: 20px; font-weight: bold; color: red;">
+    Suallar hansı aralıqdan düşsün
+  </div>
+
+  <div style="margin-top: 10px;">
+    <input id="startRange" type="number" value="1" style="width: 80px; padding: 6px;">
+    —
+    <input id="endRange" type="number" value="707" style="width: 80px; padding: 6px;">
+    sual aralığından 50 sual
+  </div>
+
+  <div style="margin-top: 30px;">
+    <input type="hidden" id="testIdHidden">
+    <button id="startExamBtn" class="btn-green">İmtahana başla</button>
+  </div>
+
+</div>
+
+<script src="/js/exam-info.js"></script>
+</body>
+</html>

@@ -1,0 +1,406 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+}
+
+/* HEADER */
+.header {
+    width: 100%;
+    height: 65px;
+    background: #063f63;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background: #ffffff;
+    height: 100vh;
+    position: fixed;
+    top: 65px;
+    left: 0;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.profile-box {
+    line-height: 1.5;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    margin: 12px 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.menu a:hover {
+    color: #0275d8;
+}
+
+
+
+.section-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 98%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background: #fff;
+}
+
+table th {
+    background: #022f4f;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-size: 15px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.btn-blue {
+    background: #1d77d1;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    &:hover {
+        background: #155a9c;
+    }
+}
+
+.btn-red {
+    background: #d63b3b;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.progress-bar {
+    width: 98%;
+    height: 10px;
+    border-radius: 5px;
+    background: #e6e6e6;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 5px;
+    background: #3cb043;
+    width: 88%; /* example */
+}
+
+
+/* exam-info */
+
+.exam-table {
+    width: 98%;
+    background: #fff;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.exam-table td {
+    padding: 10px;
+    font-size: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.btn-green {
+    background: #28a745;
+    color: white;
+    padding: 7px 15px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    &:hover {
+        background: #1e7e34;
+    }
+}
+
+/* exam.html */
+
+.question-box {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    width: 98%;
+    margin-top: 20px;
+    box-shadow: 0 0 3px rgba(0,0,0,0.1);
+}
+
+.question-text {
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.options-box {
+    margin-left: 10px;
+}
+
+.options-box label {
+    display: block;
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #f1f1f1;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.nav-buttons {
+    margin-top: 25px;
+}
+
+.nav-buttons button {
+    margin-right: 10px;
+}
+
+
+/*exam.html */
+
+/* =============================
+   EXAM PAGE STYLING (final)
+   ============================= */
+
+.content {
+    margin-left: 270px;
+    margin-top: 50px;
+    padding: 20px;
+    width: calc(100% - 310px);
+}
+
+.exam-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.exam-title {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.breadcrumb {
+    color: #999;
+    font-size: 14px;
+}
+
+.question-label {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* OPTIONS BOX */
+.question-options label {
+    display: block;
+    background: #fafafa;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.question-options label:hover {
+    background: #f0f0f0;
+}
+
+.question-options input {
+    margin-right: 10px;
+}
+
+/* BUTTON AREA */
+.button-area {
+    margin-top: 25px;
+    /* display: flex;
+    align-items: center;
+    gap: 25px; */
+}
+
+.btn-save {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-show {
+    background-color: #f0ad4e;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.nav-buttons .btn-gray,
+.nav-buttons .btn-blue {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-gray {
+    background: #e0e0e0;
+}
+
+.btn-blue {
+    background: #007bff;
+    color: white;
+}
+
+/* Bottom section */
+.exam-bottom {
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.jump-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.jump-input {
+    width: 50px;
+    height: 34px;
+    border-radius: 4px;
+    border: 1px solid #bbb;
+    padding-left: 8px;
+}
+
+.jump-link {
+    color: #007bff;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-end {
+    background: #d9534f;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.exam-timer {
+    font-size: 14px;
+    color: #555;
+}
+
+/*result page*/
+
+.result-info {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.result-info td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.wrong-item {
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #e4e4e4;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.wrong-title {
+    font-weight: bold;
+    color: #b30000;
+    margin-bottom: 10px;
+}
+
+.wrong-block div {
+    margin: 5px 0;
+}
+.wrong-box {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid red;
+}
+
+.wrong-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.wrong-table td {
+    padding: 5px 8px;
+}
+
+
+
+/* exam-finished.html */
+
+.exam-finished-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    max-width: 700px;
+}
+
+.exam-finished-box h3 {
+    margin: 0 0 15px 0;
+}
+
+.share-row img {
+    width: 28px;
+    margin-right: 10px;
+    cursor: pointer;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>İmtahan</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">İmtahan</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+  <ul class="menu">
+    <li><a href="index.html">Baş səhifə</a></li>
+    <li><a href="#">Balansını artır</a></li>
+    <li><a href="exam-info.html">İmtahan ver</a></li>
+    <li><a href="upload.html">Yeni Pdf Yukle</a></li>
+    <li><a href="#">İmtahan nəticələri</a></li>
+    <li><a href="#">Ödənişlər</a></li>
+    <li><a href="#">Xəbərlər</a></li>
+    <li><a href="#">Profil</a></li>
+    <li><a href="#">Əlaqə</a></li>
+    <li><a href="#">Çıxış</a></li>
+  </ul>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+  <div class="exam-header">
+    <span class="breadcrumb"> / İmtahan </span>
+    <h2 class="exam-title">İmtahan</h2>
+  </div>
+
+  <!-- Current question -->
+  <p id="questionText" class="question-label"><strong>Sual 1.</strong> Yüklənir...</p>
+
+  <!-- Options -->
+  <div id="optionsContainer" class="question-options">
+    <!-- JS variantları buraya dolduracaq -->
+  </div>
+
+  <!-- Buttons -->
+  <div class="button-area">
+    <button class="btn-save" type="button">Yaddaşda saxla</button>
+    <button class="btn-show" id="showCorrectBtn" type="button" style="display:none;">Düzgün cavabı göstər</button>
+
+    <div class="nav-buttons">
+      <button id="prevBtn" class="btn-gray" type="button">Əvvəlki sual</button>
+      <button id="nextBtn" class="btn-blue" type="button">Növbəti sual</button>
+    </div>
+  </div>
+
+  <!-- Bottom controls -->
+  <div class="exam-bottom">
+    <div class="jump-row">
+      <label>Sual:</label>
+      <input type="number" class="jump-input">
+      <a href="#" class="jump-link">Keç</a>
+    </div>
+
+    <button id="finishExamBtn" class="btn-end" type="button">İmtahanı bitir</button>
+    <span class="exam-timer">(120 dəqiqə 00 saniyə)</span>
+  </div>
+
+</div>
+
+<script src="/js/exam.js"></script>
+</body>
+</html>

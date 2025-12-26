@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>PDF Yüklə</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+<!-- HEADER -->
+<div class="header">İmtahan</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+  <ul class="menu">
+    <li><a href="index.html">Baş səhifə</a></li>
+    <li><a href="#">Balansını artır</a></li>
+    <li><a href="exam-info.html">İmtahan ver</a></li>
+    <li><a href="upload.html">Yeni Pdf Yukle</a></li>
+    <li><a href="#">İmtahan nəticələri</a></li>
+    <li><a href="#">Ödənişlər</a></li>
+    <li><a href="#">Xəbərlər</a></li>
+    <li><a href="#">Profil</a></li>
+    <li><a href="#">Əlaqə</a></li>
+    <li><a href="#">Çıxış</a></li>
+  </ul>
+</div>
+
+<div class="content">
+
+  <h2>Yeni imtahan PDF-i yüklə</h2>
+
+  <form id="uploadForm">
+    <label>PDF seç:</label><br>
+    <input type="file" id="pdfFile" accept="application/pdf" required>
+    <br><br>
+
+    <label>Testin adı:</label><br>
+    <input type="text" id="testTitle" placeholder="Məs: Azərbaycan Tarixi (AZ)" required>
+    <br><br>
+
+    <button class="btn-blue" type="submit">Yüklə</button>
+  </form>
+  <div id="loadingText" style="display:none; color:orange;">
+    Suallar yüklənir, bir az gözləyin...
+  </div>
+
+
+  <p id="uploadStatus" style="margin-top:15px; font-weight:bold;"></p>
+
+</div>
+
+<script src="/js/upload.js"></script>
+
+</body>
+</html>
